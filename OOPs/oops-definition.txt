@@ -1,0 +1,15 @@
+a) OOPs is a programming technique that is used to solve real world problem, how to model real
+world system with programming language.
+
+b) It is a programming technique that allows you to divide a problem into multiple objects
+that can communicate with other.
+
+c) Object based coding style in which each object (real world entity) has its own attributes
+and behaviour.
+
+d) Fundamental idea is to combine into single unit, both data and behaviour, that will promote
+modularity.
+
+e) OOPs promotes modularity by encapsulating data and behaviour within objects. This modular
+approach enhances code reusability and maintainability, as object can be used in different 
+part of the program. 
